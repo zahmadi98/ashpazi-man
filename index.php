@@ -31,7 +31,6 @@ if ($pdo instanceof PDO) {
 }
 ?>
 
-<!-- بنر صفحه اصلی -->
 <section class="hero-card">
     <div class="hero-content">
         <span class="hero-badge">✦ مرجع تخصصی آموزش آشپزی</span>
@@ -56,7 +55,6 @@ if ($pdo instanceof PDO) {
     </div>
 </section>
 
-<!-- دسته‌بندی‌های محبوب -->
 <section class="section-block">
     <div class="section-head">
         <div>
@@ -79,7 +77,6 @@ if ($pdo instanceof PDO) {
     </div>
 </section>
 
-<!-- آموزش دیداری -->
 <section class="section-block creativity-showcase">
     <div class="section-head">
         <div>
@@ -116,7 +113,6 @@ if ($pdo instanceof PDO) {
     </div>
 </section>
 
-<!-- غذاهای منتخب -->
 <section class="section-block">
     <div class="section-head">
         <div>

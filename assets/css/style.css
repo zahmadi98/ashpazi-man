@@ -70,7 +70,6 @@ img {
     padding-block: 24px 56px;
 }
 
-/* دکمه‌ها و برچسب‌ها */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -193,7 +192,6 @@ img {
     border: 1px solid var(--border-soft);
 }
 
-/* هدر و منوی ناوبری */
 .site-header {
     position: sticky;
     top: 0;
@@ -293,7 +291,6 @@ img {
     color: #FFFFFF;
 }
 
-/* زیرمنوی دسته‌بندی‌ها */
 .has-dropdown .dropdown-menu {
     display: none;
     position: absolute;
@@ -362,7 +359,6 @@ img {
     color: var(--brown);
 }
 
-/* جست‌وجوی هدر */
 .header-search {
     display: flex;
     align-items: center;
@@ -453,7 +449,6 @@ img {
     white-space: nowrap;
 }
 
-/* منوی موبایل */
 .mobile-drawer {
     display: none;
     margin-top: 10px;
@@ -509,7 +504,6 @@ img {
     font-size: 0.86rem;
 }
 
-/* پیام‌های سیستم */
 .alert {
     padding: 14px 18px;
     border-radius: var(--radius-md);
@@ -708,7 +702,6 @@ img {
     color: var(--text-muted);
 }
 
-/* بخش آموزش دیداری */
 .creativity-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -751,7 +744,6 @@ img {
     color: var(--text-muted);
 }
 
-/* کارت‌های غذاهای منتخب */
 .recipes-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -991,7 +983,6 @@ img {
     width: 100%;
 }
 
-/* صفحه جزئیات دستور پخت و اسلایدر */
 .breadcrumb {
     display: flex;
     flex-wrap: wrap;
@@ -1018,7 +1009,7 @@ img {
     margin-bottom: 28px;
 }
 
-/* اسلایدر تصاویر */
+
 .css-slider {
     width: 100%;
 }
@@ -1047,7 +1038,6 @@ img {
     object-fit: cover;
 }
 
-/* نمایش اسلاید فعال تا ۱۲ تصویر */
 #slide-0:checked ~ .slider-viewport .slide-0,
 #slide-1:checked ~ .slider-viewport .slide-1,
 #slide-2:checked ~ .slider-viewport .slide-2,
@@ -1232,7 +1222,6 @@ img {
     box-shadow: 0 0 0 2px rgba(92, 58, 33, 0.22);
 }
 
-/* خلاصه مشخصات دستور پخت */
 .recipe-summary-top {
     display: flex;
     flex-wrap: wrap;
@@ -1426,7 +1415,6 @@ img {
     flex-shrink: 0;
 }
 
-/* امتیاز و دیدگاه‌ها */
 .reviews-grid {
     display: grid;
     grid-template-columns: 0.9fr 1.1fr;
@@ -1441,7 +1429,6 @@ img {
     margin-bottom: 18px;
 }
 
-/* انتخابگر ستاره */
 .star-picker {
     display: inline-flex;
     flex-direction: row-reverse;
@@ -1584,7 +1571,6 @@ img {
     font-weight: 700;
 }
 
-/* فرم‌های ورود، ثبت‌نام، نظرسنجی و تماس */
 .split-card-section {
     display: grid;
     grid-template-columns: 1.05fr 0.95fr;
@@ -1809,7 +1795,6 @@ img {
     margin-top: 14px;
 }
 
-/* پنل مدیریت */
 .admin-stats-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1945,7 +1930,6 @@ img {
     color: var(--text-muted);
 }
 
-/* فوتر سایت */
 .site-footer {
     background-color: var(--brown-dark);
     color: #F6EFE6;
@@ -2029,7 +2013,6 @@ img {
     margin: 0;
 }
 
-/* ریسپانسیو موبایل و تبلت */
 @media (max-width: 1024px) {
     .main-nav {
         display: none;

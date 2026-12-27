@@ -77,7 +77,6 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && $pdo instanceof PDO) {
         ]);
         $newRecipeId = (int)$pdo->lastInsertId();
 
-        // تصاویر پیش‌فرض در صورت آپلود نشدن
         $finalImg = handle_image_upload('final_image', 'assets/images/recipes/ghormeh-final.jpg');
         $ingImg = handle_image_upload('ingredients_image', 'assets/images/recipes/ghormeh-ingredients.jpg');
         $stepImg = handle_image_upload('step_image', 'assets/images/recipes/ghormeh-step1.jpg');
@@ -87,7 +86,6 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && $pdo instanceof PDO) {
         $imgStmt->execute([$newRecipeId, 'ingredients', $ingImg, 'تصویر یک‌جای مواد اولیه ' . $title, 'مواد اولیه موردنیاز برای ' . $title, 2]);
         $imgStmt->execute([$newRecipeId, 'step', $stepImg, 'تصویر مراحل پخت ' . $title, 'آماده‌سازی و پخت ' . $title, 3]);
 
-        // ثبت مواد اولیه
         $lines = array_filter(array_map('trim', explode("\n", $ingredientsRaw)));
         $ingInsert = $pdo->prepare("INSERT INTO ingredients (recipe_id, item_name, amount, sort_order) VALUES (?, ?, ?, ?)");
         foreach ($lines as $idx => $line) {
@@ -99,7 +97,6 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && $pdo instanceof PDO) {
             }
         }
 
-        // ثبت مراحل پخت
         $stepLines = array_filter(array_map('trim', explode("\n", $stepsRaw)));
         $stepInsert = $pdo->prepare("INSERT INTO recipe_steps (recipe_id, step_number, title, instruction, image_path) VALUES (?, ?, ?, ?, ?)");
         foreach ($stepLines as $idx => $sLine) {

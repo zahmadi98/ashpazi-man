@@ -1,5 +1,4 @@
 <?php
-// مدیریت سشن و ورود کاربران
 
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
@@ -8,7 +7,6 @@ if (session_status() === PHP_SESSION_NONE) {
 require_once __DIR__ . '/../config/db.php';
 require_once __DIR__ . '/functions.php';
 
-// بررسی کوکی مرا به خاطر بسپار
 if (empty($_SESSION['user_id']) && !empty($_COOKIE['ashpazi_remember']) && $pdo instanceof PDO) {
     $token = $_COOKIE['ashpazi_remember'];
     $stmt = $pdo->prepare("SELECT id, full_name, email, role FROM users WHERE remember_token = ? LIMIT 1");

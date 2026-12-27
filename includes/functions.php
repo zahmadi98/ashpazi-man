@@ -1,5 +1,4 @@
 <?php
-// توابع کمکی سایت
 
 function e(?string $value): string
 {
@@ -13,14 +12,12 @@ function asset_url(string $path): string
     }
 
     $path = ltrim($path, '/');
-    // Keep images working for databases seeded before the filename was corrected.
+
     if ($path === 'assets/images/recipes/zereshk-final.png') {
         $path = 'assets/images/recipes/zereshk-final.jpg';
     }
 
-    // Entry scripts live at the app root, even when the URL continues with PATH_INFO.
-    $scriptDirectory = dirname($_SERVER['SCRIPT_NAME'] ?? '/index.php');
-    return rtrim($scriptDirectory, '/') . '/' . $path;
+    return '/' . $path;
 }
 
 function fa_num($value): string

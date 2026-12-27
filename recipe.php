@@ -6,7 +6,6 @@ if ($recipeId <= 0) {
     redirect('category.php');
 }
 
-// ثبت تعاملات کاربر (علاقه‌مندی، لایک، امتیاز و دیدگاه)
 if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && $pdo instanceof PDO) {
     if (!verify_csrf()) {
         set_flash('error', 'درخواست نامعتبر بود. لطفاً دوباره تلاش کنید.');
@@ -201,7 +200,6 @@ $totalSlides = count($images);
     <span><?= e($recipe['title']) ?></span>
 </nav>
 
-<!-- اسلایدر تصاویر دستور پخت -->
 <section class="recipe-hero-card">
     <div class="recipe-slider-column">
         <div class="css-slider">
@@ -237,7 +235,6 @@ $totalSlides = count($images);
                 <?php endforeach; ?>
             </div>
 
-            <!-- تصاویر بیشتر -->
             <div class="slider-more-wrap">
                 <div class="slider-more-header">
                     <span class="more-title">تصاویر بیشتر (نهایی، مواد اولیه یک‌جا و مراحل پخت)</span>
@@ -313,7 +310,6 @@ $totalSlides = count($images);
     </div>
 </section>
 
-<!-- مواد لازم و مراحل پخت -->
 <section class="recipe-details-grid">
     <div class="ingredients-card">
         <h2 class="card-heading">مواد لازم برای <?= fa_num((int)$recipe['servings']) ?> نفر</h2>
@@ -357,7 +353,6 @@ $totalSlides = count($images);
     </div>
 </section>
 
-<!-- امتیاز و دیدگاه کاربران -->
 <section id="reviews" class="reviews-section">
     <div class="reviews-grid">
         <div class="rate-box-card">

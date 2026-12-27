@@ -14,7 +14,6 @@ $allMainCategories = [];
 $recipes = [];
 $userFavIds = [];
 
-// ثبت یا حذف علاقه‌مندی
 if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && isset($_POST['toggle_favorite_id']) && $pdo instanceof PDO) {
     if (!is_logged_in()) {
         set_flash('info', 'برای افزودن به علاقه‌مندی‌ها ابتدا وارد حساب کاربری شوید.');
@@ -184,7 +183,6 @@ $headingTitle = $currentCategory ? $currentCategory['name'] : 'همه دستور
     </form>
 </section>
 
-<!-- فهرست ردیفی غذاها -->
 <section class="recipe-rows-list">
     <?php if (empty($recipes)): ?>
         <div class="empty-state">
